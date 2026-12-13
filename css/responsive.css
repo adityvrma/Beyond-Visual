@@ -66,3 +66,17 @@
   .title, .split-layout .title, .contact .title { font-size: 1.75rem; }
   .foot-grid { grid-template-columns: 1fr; }
 }
+
+/* ===== PHASE 2 RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .est-grid { grid-template-columns: 1fr; }
+  .est-summary { position: static; }
+}
+@media (max-width: 600px) {
+  .wa-float { width: 48px; padding: 0; justify-content: center; }
+  .wa-float span { display: none; }
+  .form-actions .btn { width: 100%; }
+  .player-time { display: none; }
+  .player-btn { padding: 6px 9px; font-size: .7rem; }
+  .est-modes { width: 100%; }
+}
